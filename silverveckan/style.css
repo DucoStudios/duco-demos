@@ -102,6 +102,18 @@ header.hero::after{content:"";position:absolute;inset:0;background:linear-gradie
   .hero2 h1 em{transform:rotate(-2deg);margin-top:.2em}
 }
 
+/* videoband med rosa ton */
+.videoband{position:relative;overflow:hidden;min-height:min(78vh,720px);display:flex;align-items:center;text-align:center;color:#fff8f3;padding:120px 0}
+.videoband video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.videoband::before{content:"";position:absolute;inset:0;background:#d98f9c;mix-blend-mode:multiply;z-index:1}
+.videoband::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(91,31,46,.25),rgba(91,31,46,.55));z-index:1}
+.videoband .wrap{position:relative;z-index:2;max-width:760px}
+.videoband .eyebrow{color:#ffe3e8}
+.videoband h2{color:#fff8f3;font-size:clamp(2.4rem,5vw,4rem)}
+.videoband h2 em{display:block;color:var(--pink);margin-top:.15em}
+.videoband p{font-size:1.15rem;max-width:44ch;margin:22px auto 30px;opacity:.95}
+@media (prefers-reduced-motion:reduce){.videoband video{display:none}.videoband{background:url(video/verkstad-poster.jpg) center/cover}}
+
 /* faktarad under hero */
 .facts{background:var(--card);border-bottom:1px solid var(--line)}
 .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:22px;padding-bottom:22px}
